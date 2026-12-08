@@ -1,0 +1,84 @@
+{
+  "configVersion": 2,
+  "enabled": true,
+  "engineMode": 1,
+  "revealRadius": 1,
+  "treatFluidsAsExposure": true,
+  "treatTransparentAsExposure": true,
+  "fakeOreDensity": 0.2,
+  "hiddenBlocks": [
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore",
+    "minecraft:emerald_ore",
+    "minecraft:deepslate_emerald_ore",
+    "minecraft:gold_ore",
+    "minecraft:deepslate_gold_ore",
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore",
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore",
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:lapis_ore",
+    "minecraft:deepslate_lapis_ore",
+    "minecraft:raw_iron_block",
+    "minecraft:raw_copper_block",
+    "minecraft:nether_gold_ore",
+    "minecraft:nether_quartz_ore",
+    "minecraft:ancient_debris"
+  ],
+  "dimensions": {
+    "minecraft:overworld": {
+      "enabled": true,
+      "maxY": 64,
+      "fallbackBlock": "minecraft:stone",
+      "deepFallbackBlock": "minecraft:deepslate",
+      "fakeOres": [
+        "minecraft:diamond_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:redstone_ore",
+        "minecraft:lapis_ore",
+        "minecraft:emerald_ore",
+        "minecraft:copper_ore",
+        "minecraft:coal_ore"
+      ]
+    },
+    "minecraft:the_nether": {
+      "enabled": true,
+      "maxY": 128,
+      "fallbackBlock": "minecraft:netherrack",
+      "deepFallbackBlock": "minecraft:netherrack",
+      "fakeOres": [
+        "minecraft:ancient_debris",
+        "minecraft:nether_gold_ore",
+        "minecraft:nether_quartz_ore"
+      ]
+    },
+    "minecraft:the_end": {
+      "enabled": false,
+      "maxY": 256,
+      "fallbackBlock": "minecraft:end_stone",
+      "deepFallbackBlock": "minecraft:end_stone",
+      "fakeOres": []
+    },
+    "*": {
+      "enabled": true,
+      "maxY": 64,
+      "fallbackBlock": "minecraft:stone",
+      "deepFallbackBlock": "minecraft:deepslate",
+      "fakeOres": [
+        "minecraft:diamond_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:redstone_ore",
+        "minecraft:lapis_ore",
+        "minecraft:emerald_ore",
+        "minecraft:copper_ore",
+        "minecraft:coal_ore"
+      ]
+    }
+  }
+}

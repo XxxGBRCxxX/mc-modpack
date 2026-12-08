@@ -1,0 +1,13 @@
+{
+ "pack": {
+  "description": "HGUT 服务端模组汉化 / server mods zh_cn",
+  "min_format": [
+   15,
+   0
+  ],
+  "max_format": [
+   9999,
+   0
+  ]
+ }
+}

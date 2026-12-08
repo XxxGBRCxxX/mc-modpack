@@ -1,0 +1,52 @@
+XPlus 26.1.2 服务器端（Fabric 0.19.3 / Java 25）
+================================================
+本包给「已有现成 Fabric 服务器」用：解压后覆盖到服务器根目录即可，不需要上传 server.jar、libraries、jre。
+
+一、目录对照（解压后就是服务器根目录的结构）
+  mods\                 40 个服务端 mod（已剔除纯客户端 mod）
+  config\               这些 mod 的配置（首次启动也能自动生成，带上省得调）
+  world\carpet.conf     Carpet 设置：commandPlayer=true / carpetCommandPermissionLevel=2
+  world\datapacks\      两个成就数据包（BlazeandCave 1.20.3 + Advancements+ 26.1.2）
+  server.properties.示例 参考配置（别直接覆盖你自己的，先比对）
+
+二、服务器要求
+  1. Minecraft 26.1.2 + Fabric Loader 0.19.3
+  2. Java 25（必须，26.1.2 的 javaVersion 是 java-runtime-epsilon 25）
+  3. 内存建议 4G 起（-Xms2G -Xmx4G）
+
+三、上传步骤（糖糕云面板）
+  1. 先关服。
+  2. 把 mods\config\world 三个文件夹上传/解压覆盖到服务器根目录（world 只会新增 datapacks 与 carpet.conf，不会动你的地图数据）。
+  3. 你的服务器根目录原有的 fabric\ libraries\ versions\ 不用动。
+  4. 若你的世界目录不叫 world，把 world\carpet.conf 和 world\datapacks\ 挪到 <你的世界名>\ 下。
+  5. 启动，控制台看到 "Done (x.xxs)!" 即成功。
+
+四、玩家能用的命令
+  /tpa <玩家>        请求传送到对方（对方 /tpaccept 同意）
+  /tphere <玩家>     把对方拉过来（需权限）
+  /sethome /home /delhome   设置/回到/删除家
+  /setwarp /warp /delwarp   公会/公共传送点（管理员建，玩家用）
+  /back              回到上一次死亡/传送前的位置
+  /player <名字> spawn|kill|use|attack|drop|jump|sneak|move|look   Carpet 假人
+  /carpet ...        查看/修改 Carpet 规则（普通玩家在 2 级权限下可用）
+  /lp ...            LuckPerms 权限管理（管理员）
+  /advancement      原版成就；额外成就由两个数据包提供（按 L 打开成就界面看新标签）
+
+五、权限说明（重要）
+  · tar/home/warp/back 这套（ziy-swthb）默认所有玩家可用，配置文件在 config\swthb.json，可关掉某些指令。
+  · Carpet 的 /player 需要玩家至少有 2 级权限（gamemasters）。
+    做法：在 ops.json 里给玩家写 "level": 2（或 /op 之后把 level 改成 2 再重启）。
+    本包已经把 world\carpet.conf 里的 carpetCommandPermissionLevel 设成 2，
+    所以 2 级权限的普通玩家就能 /player spawn，不需要给满级 OP。
+  · LuckPerms 已装，可给普通玩家单独发节点（例如 lp group default permission set ... true）。
+
+六、地形说明
+  · Terralith 2.6.2 + Tectonic 3.0.28（依赖 lithostitched）——只影响**新生成**的区块，
+    已经生成过的地图不会被改写。想要新地形就开新世界。
+  · 客户端整合包里没有这两个模组，玩家进服不受影响（地形是服务端生成的）。
+
+七、常见问题
+  · 启动报 UnsupportedClassVersionError / 需要 Java 25 → 面板里把 Java 换成 25。
+  · 启动报 mod 版本不匹配 → 确认 Fabric Loader 是 0.19.3，MC 是 26.1.2。
+  · 玩家进服被踢（mod 列表不一致）→ 让玩家用 XPlus 26.1.2 客户端进；客户端里那 41 个纯客户端 mod 不影响进服。
+  · 成就包不生效 → 确认两个 zip 在 <世界名>\datapacks\ 下，且 /reload 或重启过。
