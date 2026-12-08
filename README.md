@@ -96,8 +96,8 @@ python gen_board.py      # 生成成就展示板
 
 ## 引用的资源与接口
 
-- [object Object]
-- [object Object]
+- [Modrinth 搜索端点（facets 限 26.1.2 与 fabric）](https://api.modrinth.com/v2/search)
+- [Minecraft 资源与库下载（按 sha1 校验）](https://resources.download.minecraft.net/)
 
 ## 关于 Vibe Coding
 
