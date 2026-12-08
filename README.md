@@ -88,18 +88,18 @@ python gen_board.py      # 生成成就展示板
 
 本项目在设计与实现过程中参考了以下开源项目与技术资料：
 
-- [Modrinth API v2（模组检索、版本与依赖解析）](https://api.modrinth.com/v2/)
-- [Mojang piston-meta（Java 25 版本清单）](https://piston-meta.mojang.com/)
-- [MyMemory 翻译接口（批量汉化，实测会撞 429）](https://api.mymemory.translated.net/get)
-- [CFPAOrg/Minecraft-Mod-Language-Package（模组汉化资源包（整合包内置汉化的来源））](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package)
-- [gnembon/ca（Carpet Addition（服务端技术向模组））](https://github.com/gnembon/ca)
-- [liuyuexiaoyu1/Carpet-Igny-Addition（Carpet 扩展模组）](https://github.com/liuyuexiaoyu1/Carpet-Igny-Addition)
-- [tiehu/carpet-bot-limit（假人数量限制模组）](https://github.com/tiehu/carpet-bot-limit)
-- [Nettakrim/Fake-AFK（伪 AFK 模组）](https://github.com/Nettakrim/Fake-AFK)
-- [Craemon/Players-Drop-Heads（玩家掉落头颅模组）](https://github.com/Craemon/Players-Drop-Heads)
-- [halfkite/rankboard（在线时长排行榜模组）](https://github.com/halfkite/rankboard)
-- [Cjsah/ModWrapper（模组包装/兼容层）](https://github.com/Cjsah/ModWrapper)
-- [adoptium/temurin25-binaries（Java 25 运行时（服务端启动环境））](https://github.com/adoptium/temurin25-binaries)
+- [Modrinth API v2](https://api.modrinth.com/v2/) — 模组检索、版本与依赖解析
+- [Mojang piston-meta](https://piston-meta.mojang.com/) — Java 25 版本清单
+- [MyMemory 翻译接口](https://api.mymemory.translated.net/get) — 批量汉化，实测会撞 429
+- [CFPAOrg/Minecraft-Mod-Language-Package](https://github.com/CFPAOrg/Minecraft-Mod-Language-Package) — 模组汉化资源包（整合包内置汉化的来源）
+- [gnembon/ca](https://github.com/gnembon/ca) — Carpet Addition（服务端技术向模组）
+- [liuyuexiaoyu1/Carpet-Igny-Addition](https://github.com/liuyuexiaoyu1/Carpet-Igny-Addition) — Carpet 扩展模组
+- [tiehu/carpet-bot-limit](https://github.com/tiehu/carpet-bot-limit) — 假人数量限制模组
+- [Nettakrim/Fake-AFK](https://github.com/Nettakrim/Fake-AFK) — 伪 AFK 模组
+- [Craemon/Players-Drop-Heads](https://github.com/Craemon/Players-Drop-Heads) — 玩家掉落头颅模组
+- [halfkite/rankboard](https://github.com/halfkite/rankboard) — 在线时长排行榜模组
+- [Cjsah/ModWrapper](https://github.com/Cjsah/ModWrapper) — 模组包装/兼容层
+- [adoptium/temurin25-binaries](https://github.com/adoptium/temurin25-binaries) — Java 25 运行时（服务端启动环境）
 
 感谢原作者的公开工作。
 
